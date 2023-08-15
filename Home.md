@@ -6,7 +6,8 @@ easily and to view the talks that come alongside those tools.
 
 I had two option structures to think of when categorizing the tools shared, and in the end, thought the first option as being the best to avoid a nested repo in the long run.
 
-## Option 1: Year-Based Structure within Categories:
+## Structuring of Tools:
+### Option 1: Year-Based Structure within Categories:
 - Categorizing tools based on categories present and then incrementing based on year release within that folder category.
 ```markdown
 Defcon-Arsenals/
@@ -56,7 +57,7 @@ Defcon-Arsenals/
 └── ...
 ```
 
-## Option 2: Year-Based Top-Level Structure:
+### Option 2: Year-Based Top-Level Structure:
 - An easy way to categorize the tools based on the released years and all the tools under that year.
 
 ```markdown
