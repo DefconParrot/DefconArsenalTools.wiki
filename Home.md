@@ -14,7 +14,7 @@ I had two option structures to think of when categorizing the tools shared, and 
 ### Option 1: Year-Based Structure within Categories:
 - Categorizing tools based on categories present and then incrementing based on year release within that folder category.
 ```markdown
-Defcon-Arsenals/
+DefconArsenalTools/
 │
 ├── Malware/
 │   ├── README.md
@@ -65,7 +65,7 @@ Defcon-Arsenals/
 - An easy way to categorize the tools based on the released years and all the tools under that year.
 
 ```markdown
-Defcon-Arsenals/
+DefconArsenalTools/
 │
 ├── DC30/
 │   ├── Malware/
@@ -110,15 +110,15 @@ Defcon-Arsenals/
 ## Current Tool Categories present:
 | Folder Category                                                                             | About                                                                      |
 | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [SampleSubmission](https://github.com/DefconParrot/DArT/tree/main/SampleSubmission)         | - Folder containing sample tool submission format                          |
-| [exploitation](https://github.com/DefconParrot/DArT/tree/main/exploitation)                 | - Folder containing exploitation tools                                     |
-| [frameworks](https://github.com/DefconParrot/DArT/tree/main/frameworks)                     | - Folder containing frameworks presented at Defcon (DC)                    |
-| [hardening](https://github.com/DefconParrot/DArT/tree/main/hardening)                       | - Folder with all hardening tools as seen in Defcon                        |
-| [malware_research](https://github.com/DefconParrot/DArT/tree/main/malware_research)         | - Folder containing malware researchers whose demos were presented at Defcon |
-| [network_attacks](https://github.com/DefconParrot/DArT/tree/main/network_attacks)           | - Folder containing network attack tools presented at Defcon Conference    |
-| [phishing](https://github.com/DefconParrot/DArT/tree/main/phishing)                         | - Folder containing tools categorized as of phishing nature                |
-| [reverse_exploitation](https://github.com/DefconParrot/DArT/tree/main/reverse_exploitation) | - Folder containing reverse exploitation tools presented at Defcon         |
-| [lock_picking](https://github.com/DefconParrot/DArT/tree/main/lock_picking)                 | - Folder containing lock picking materials presented at Defcon             |
+| [SampleSubmission](https://github.com/DefconParrot/DefconArsenalTools/tree/main/SampleSubmission)         | - Folder containing sample tool submission format                          |
+| [exploitation](https://github.com/DefconParrot/DefconArsenalTools/tree/main/exploitation)                 | - Folder containing exploitation tools                                     |
+| [frameworks](https://github.com/DefconParrot/DefconArsenalTools/tree/main/frameworks)                     | - Folder containing frameworks presented at Defcon (DC)                    |
+| [hardening](https://github.com/DefconParrot/DefconArsenalTools/tree/main/hardening)                       | - Folder with all hardening tools as seen in Defcon                        |
+| [malware_research](https://github.com/DefconParrot/DefconArsenalTools/tree/main/malware_research)         | - Folder containing malware researchers whose demos were presented at Defcon |
+| [network_attacks](https://github.com/DefconParrot/DefconArsenalTools/tree/main/network_attacks)           | - Folder containing network attack tools presented at Defcon Conference    |
+| [phishing](https://github.com/DefconParrot/DefconArsenalTools/tree/main/phishing)                         | - Folder containing tools categorized as of phishing nature                |
+| [reverse_exploitation](https://github.com/DefconParrot/DefconArsenalTools/tree/main/reverse_exploitation) | - Folder containing reverse exploitation tools presented at Defcon         |
+| [lock_picking](https://github.com/DefconParrot/DefconArsenalTools/tree/main/lock_picking)                 | - Folder containing lock picking materials presented at Defcon             |
 
 ## Tool Sources
 
@@ -126,13 +126,13 @@ Tools Reference: => [DEF CON Media](https://media.defcon.org/)
 Demo Prentations: => [DEF CON Talks](https://www.youtube.com/user/DEFCONConference/playlists)
 DArT on 𝕏(fka Twitter): => [DArT on 𝕏(fka Twitter)](https://twitter.com/DCArsenalTools)
 
-![DaRT tool sample on social media](https://github.com/DefconParrot/DArT/assets/30528167/fbbf1b79-0c46-4e99-aeb0-1bc611ffa794)
+![DaRT tool sample on social media](https://github.com/DefconParrot/DefconArsenalTools/assets/30528167/fbbf1b79-0c46-4e99-aeb0-1bc611ffa794)
 
 ---
 
 ## General Contribution
 
-To submit a tool, either submit it to one of the folders in the category that matches your tool, or create a new folder with your tool category if not present.
+To submit a tool, either submit it to one of the folders in the category that matches your tool or create a new folder with your tool category if not present.
 
 For a smooth and effective collaboration, please adhere to the following guidelines:
 
@@ -159,13 +159,13 @@ Fork this repository by clicking on the "_Fork_" button at the top right corner 
 1. Clone the forked repository to your local machine using the following command:
 
 ```markdown
-git clone https://github.com/DefconParrot/DArT.git
+git clone https://github.com/DefconParrot/DefconArsenalTools.git
 ```
 
 2. Navigate to the project directory:
 
 ```markdown
-cd DArT
+cd DefconArsenalTools
 ```
 
 #### Create a Branch
@@ -217,7 +217,7 @@ To maintain consistency throughout the project, we follow certain code styles an
 - Ensure your code is well-documented and easy to understand.
 - Write meaningful commit messages that describe your changes.
 
-Now it's time to submit a Pull Request (PR) to the main [DArT repository](https://github.com/DefconParrot/DArT). Follow these steps:
+Now it's time to submit a Pull Request (PR) to the main [DArT repository](https://github.com/DefconParrot/DefconArsenalTools). Follow these steps:
 
 1. Visit your forked repository on GitHub.
 2. Click on the "_Compare & pull request_" button next to your newly pushed branch.
@@ -233,6 +233,7 @@ If you have any questions or need further assistance, don't hesitate to reach ou
 ## Contact Us (𝕏(Twitter))
 
 - Defcon Parrot => [Get in touch](https://twitter.com/DefconParrot)
+- Defcon Arsenal Tools (DArTs) => [Get in touch](https://twitter.com/DCArsenalTools)
 - DefconGroups => [Get in touch](https://twitter.com/defcongroups)
 - Defcon Conference => [Get in touch](https://twitter.com/defcon)
 
